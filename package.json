@@ -1,0 +1,17 @@
+{
+  "name": "kodnestcareers",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "pnpm dev:web",
+    "dev:web": "pnpm --filter web dev",
+    "dev:worker": "pnpm --filter worker dev",
+    "build": "echo \"build not implemented yet\"",
+    "lint": "echo \"lint not implemented yet\"",
+    "test": "echo \"test not implemented yet\"",
+    "docker:up": "sh infra/scripts/up-local.sh",
+    "docker:down": "sh infra/scripts/down-local.sh",
+    "docker:reset": "sh infra/scripts/reset-local.sh"
+  }
+}

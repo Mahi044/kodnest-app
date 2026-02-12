@@ -1,0 +1,36 @@
+# dependencies
+node_modules
+
+# output
+dist
+.turbo
+.next
+coverage
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor
+.vscode
+.idea
+*.swp
+
+# os
+.DS_Store
+Thumbs.db
+
+# prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# temporary
+tmp
+*.tmp
